@@ -25,3 +25,10 @@ Caster
 
 **Notes**
 Put M3 Heat Inserts
+
+
+**To do**
+- Hub motor sizing
+- Sill gap and threshold crossing
+- Stability and structure
+- Constraint checks
