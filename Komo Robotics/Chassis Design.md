@@ -32,3 +32,5 @@ Put M3 Heat Inserts
 - Sill gap and threshold crossing
 - Stability and structure
 - Constraint checks
+
+See what's written by claude then try to type it out yourself
