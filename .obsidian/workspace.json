@@ -68,7 +68,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -245,8 +245,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1e248a2d505e2b46",
+  "active": "66dc7dcb153ece7a",
   "lastOpenFiles": [
+    "Courses.md",
     "attachments/Pasted image 20261203205206.png",
     "Komo Robotics/Chassis Design.md",
     "Deadlock/Wraith Play.md",
@@ -256,7 +257,6 @@
     "Komo Robotics/attachments/Pasted image 20261123202308.png",
     "Komo Robotics/Why Odom Frame.md",
     "Komo Robotics/attachments/Pasted image 20261119221603.png",
-    "Courses.md",
     "ME 599/PSC Project/Week 2 Task.md",
     "Komo Robotics/Discovery Calls.md",
     "Komo Robotics/Continued Prompts.md",
@@ -269,7 +269,6 @@
     "Komo Robotics/attachments/Pasted image 20261111170805.png",
     "Komo Robotics/attachments/Pasted image 20261111170749.png",
     "Komo Robotics/attachments/Pasted image 20261111170733.png",
-    "ME 599/PSC Project/attachments/Pasted image 20261110175503.png",
     "ME 599/PSC Project/attachments/Untitled",
     "ME 599/PSC Project/What The Project Is.md",
     "ME 572/Project 1 - Interior Lighting Design and Energy Analysis.md",
