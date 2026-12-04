@@ -51,9 +51,24 @@
               "icon": "lucide-file",
               "title": "Chassis Design"
             }
+          },
+          {
+            "id": "1e248a2d505e2b46",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Courses.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Courses"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -108,7 +123,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -229,11 +245,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2f00364704df51e8",
+  "active": "1e248a2d505e2b46",
   "lastOpenFiles": [
+    "Komo Robotics/Chassis Design.md",
     "Deadlock/Wraith Play.md",
     "ME 599/PSC Project/Week 1 Task (Assumed).md",
-    "Komo Robotics/Chassis Design.md",
     "Untitled.md",
     "Deadlock",
     "Komo Robotics/attachments/Pasted image 20261123202308.png",
