@@ -111,3 +111,4 @@ MTE 481/482 - Mechatronics Engineering Design Project
 SYDE 542
 
 
+![[Pasted image 20261203205206.png]]
