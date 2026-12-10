@@ -58,17 +58,17 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Courses.md",
+                "file": "Deadlock/Wraith Play.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Courses"
+              "title": "Wraith Play"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -102,7 +102,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "courses",
+                "query": "wraith",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -245,13 +245,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "66dc7dcb153ece7a",
+  "active": "1e248a2d505e2b46",
   "lastOpenFiles": [
     "Courses.md",
-    "attachments/Pasted image 20261203205206.png",
     "Komo Robotics/Chassis Design.md",
-    "Deadlock/Wraith Play.md",
     "ME 599/PSC Project/Week 1 Task (Assumed).md",
+    "attachments/Pasted image 20261203205206.png",
+    "Deadlock/Wraith Play.md",
     "Untitled.md",
     "Deadlock",
     "Komo Robotics/attachments/Pasted image 20261123202308.png",

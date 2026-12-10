@@ -1,64 +1,51 @@
-This is a **Hybrid Hyper-Carry / Card-Spam Wraith** build. The goal is to scale your fire rate, on-hit spirit procs, and bounce damage so that every magazine generates a flood of **Card Tricks**, turning you into both a massive single-target assassin and a multi-target teamfight shredder.
+Main Build _(Buy from left to right)_
 
-### 1. How the Build Works (Core Mechanics & Combos)
+1. **Rapid Rounds** _(800 W — Early Fire Rate)_
+2. **Extra Spirit** _(800 S — Early Card Damage)_
+3. **Swift Striker** _(1,600 W — Upgrades from Rapid Rounds; +20% Fire Rate)_
+4. **Quicksilver Reload** _(1,600 S — **Imbue on Card Trick** for instant ammo + cooldown)_
+5. **Enchanter's Emblem** _(1,600 S — +5% CDR & Spirit)_
+6. **Spirit Lifesteal** _(1,600 V — Sustain + builds into Spiritual Overflow)_
+7. **Burst Fire** _(3,200 W — Upgrades from Swift Striker; +42% Fire Rate)_
+8. **Extra Charge** _(800 S — **Hits 4.8k Spirit Spike at 9.6k souls** + extra card charge)_
+9. **Spirit Shredder Bullets** _(1,600 W — **Hits 4.8k Weapon Spike at 11.2k souls** + Spirit Shred)_
+10. **Surge of Power** _(3,200 S — Upgrades from Extra Spirit; **Imbue on Card Trick**)_
+11. **Mercurial Magnum** _(6,400 S — Upgrades from Quicksilver Reload; converts Spirit to gun damage)_
+12. **Spiritual Overflow** _(6,400 W — Upgrades from Spirit Lifesteal; endgame card machine gun)_
 
-- **Ability Order (from top-right chart):**
-    
-    1. **Unlock order:** Card Trick (`1`) $\rightarrow$ Project Mind (`2`) $\rightarrow$ Full Auto (`3`) $\rightarrow$ Telekinesis (`4`).
-        
-    2. **First Rush — Max Full Auto (`3`):** You put 1 early point in Card Trick (`1`) and Project Mind (`2`), then rush **Full Auto (`3`)** all the way to Tier 3 (5 AP). Maxed Full Auto grants Spirit Lifesteal and massive fire rate, which sustains you in duels and generates cards faster.
-        
-    3. **Second Rush — Max Telekinesis (`4`):** After Full Auto is maxed, dump points into **Telekinesis (`4`)** to max it out for lower cooldown and stronger lockdown, then finish **Card Trick (`1`)** and **Project Mind (`2`)**.
-        
-- **Key Item Synergies:**
-    
-    - **Surge of Power (imbue on Card Trick or Full Auto) + Quicksilver Reload (imbue on Card Trick):** Imbuing Card Trick with Quicksilver Reload means throwing a card instantly reloads your gun and grants bonus fire rate. Putting Surge of Power on Card Trick (or Full Auto) gives huge bursts of Spirit Power and move speed every time you cast.
-        
-    - **Ricochet + Tesla Bullets + Toxic Bullets + Capacitor:** Wraith generates Card Trick charges by dealing bullet damage. Ricochet bounces your shots to nearby enemies, proccing Tesla chain lightning and Toxic Bullets on multiple targets while refilling your cards almost instantly during fights.
-        
-    - **Mercurial Magnum + Boundless Spirit:** Mercurial Magnum adds flat Spirit damage to your bullets scaling off your Spirit Power. Boundless Spirit supercharges your cards, Full Auto, and Mercurial Magnum procs all at once.
-        
-- **Standard Execution Combo:**
-    
-    1. Pop **Fleetfoot** (and **Full Auto** if engaging aggressively) to close distance or flank from an off-angle.
-        
-    2. Lock down a priority target with **Telekinesis**.
-        
-    3. Unload your magazine into their head while suspended, weaving **Card Tricks** between bursts to trigger **Quicksilver Reload** so you never have to sit through a manual reload animation.
-        
-    4. Hold **Project Mind (`2`)** to chase a flash/dash or teleport onto high ground to escape once enemy backup arrives.
-        
+---
 
-### 2. Your Power Spikes & What to Do When You Hit Them
+Flex Slots 1–4 _(Buy from left to right)_
 
-#### Spike 1: **Tesla Bullets + Quicksilver Reload** (~6–8 mins / Early-to-Mid Transition)
+- **Rapid Recharge** _(3,200 S — Upgrades from Extra Charge; +14% Charge CDR & +2 max cards)_
+- **Escalating Resilience** _(3,200 V — **Hits 4.8k Vitality Spike** + bullet armor while firing)_
+- **Boundless Spirit** _(6,400 S — Massive endgame Spirit & health scaling)_
+- **Ricochet** _(6,400 W — Bounced bullets count as extra hits for fast teamfight/jungle cards)_
 
-- **Why it's a spike:** Quicksilver Reload removes your downtime in lane trades, and Tesla Bullets drastically increases your wave-clear and jungle-clearing speed.
-    
-- **What to do:** **Hyper-farm.** Stop taking coin-flip fights. Shove your lane wave quickly, immediately rotate into nearby neutral camps and Sinner's Sacrifice machines, and return to catch the next wave. Only fight if an enemy overextends under your tower or your jungler ganks with CC.
-    
+---
 
-#### Spike 2: **Maxed Full Auto (5 AP) + Ricochet + Mercurial Magnum** (~15–22 mins / Core Online)
+Upgrades _(Buy from left to right)_
 
-- **Why it's a spike:** This is your biggest mid-game inflection point. Maxed Full Auto gives you sustain and fire rate, Ricochet turns every camp and wave into instant souls while multiplying your card generation, and Mercurial Magnum gives you lethal 1v1 burst.
-    
-- **What to do:**
-    
-    1. **Clean out the map:** Vacuum up Tier 2/3 jungle camps in seconds with Ricochet + Tesla.
-        
-    2. **Hunt isolated side-laners:** Look at the minimap for enemy carries or supports pushing a side lane alone. Flank with Fleetfoot, Telekinesis them, and melt them before their team can rotate.
-        
-    3. **Take Objectives:** With Full Auto + Burst Fire + Mercurial Magnum, you shred Walkers and Mid-Boss faster than almost anyone in the lobby.
-        
+- **Spirit Rend** _(3,200 W — Upgrades from Spirit Shredder Bullets)_
+- **Crippling Headshot** _(6,400 W — Shreds Bullet & Spirit Resist on headshots)_
+- **Leech** _(6,400 V — Upgrades from Spirit Lifesteal if you don't go Spiritual Overflow, or bought standalone)_
+- **Spellslinger** _(6,400 W — Gun + Spirit synergy when weaving cards)_
+- **Capacitor** _(6,400 W — Active slow + removes enemy buffs)_
 
-#### Spike 3: **Boundless Spirit + Toxic Bullets / Capacitor + Late-Game Tier 4s** (25+ mins / Late Game)
+---
 
-- **Why it's a spike:** Your cards hit like trucks, Toxic Bullets + Spirit Rend shred tanky frontliners, and Capacitor strips enemy shields/buffs while amplifying your electric damage.
-    
-- **What to do:** **Play disciplined teamfights—never engage first.**
-    
-    - Wait 2–3 seconds for your frontline to bait out enemy stuns and ultimates.
-        
-    - Angle in from the side, Telekinesis their backline carry or biggest teamfight threat, and delete them.
-        
-    - **Buy your situational defense:** If you are getting chain-stunned or focused the moment you show, pause damage items and grab **Unstoppable** (against heavy CC like Lash/Mo & Krill/Dynamo) or **Cheat Death / Ethereal Shift** from your late/situational tabs so you survive the initial burst.
+Situational _(OPTIONAL — Buy as and when needed)_
+
+- **Transcendent Cooldown** _(6,400 S — Extra card generation speed late game)_
+- **Unstoppable** _(6,400 V — Active CC immunity)_
+- **Dispel Magic** _(3,200 V — Active debuff cleanse; hits 4.8k Vitality spike)_
+- **Spellbreaker** _(6,400 V — Anti-burst protection; hits 4.8k Vitality spike)_
+- **Spirit Resilience** _(3,200 V — Against heavy Spirit teams; hits 4.8k Vitality spike)_
+- **Metal Skin** _(3,200 V — Against heavy gun carries; hits 4.8k Vitality spike)_
+
+---
+
+Lane Sustain _(OPTIONAL)_
+
+- **Healing Rite** _(800 V — Sell later when slots fill up)_
+- **Extra Regen** _(800 V — Sell later when slots fill up)_
