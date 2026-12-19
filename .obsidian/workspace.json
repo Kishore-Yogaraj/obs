@@ -26,15 +26,13 @@
             "id": "66dc7dcb153ece7a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "ME 599/PSC Project/Week 1 Task (Assumed).md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
+                "file": "Untitled 2.base",
+                "viewName": "View"
               },
-              "icon": "lucide-file",
-              "title": "Week 1 Task (Assumed)"
+              "icon": "lucide-table",
+              "title": "Untitled 2"
             }
           },
           {
@@ -246,10 +244,11 @@
   },
   "active": "66dc7dcb153ece7a",
   "lastOpenFiles": [
+    "ME 599/PSC Project/Week 1 Task (Assumed).md",
+    "Untitled 2.base",
     "Komo Robotics/Chassis Design.md",
     "Deadlock/Wraith Play.md",
     "Courses.md",
-    "ME 599/PSC Project/Week 1 Task (Assumed).md",
     "attachments/Pasted image 20261203205206.png",
     "Untitled.md",
     "Deadlock",
@@ -289,7 +288,6 @@
     "ME 599/MATLAB Learning/Stateflow Onramp.md",
     "ME 599/MATLAB Learning/attachments",
     "ME 599/MATLAB Learning",
-    "ME 599",
-    "Komo Robotics/SolidWorks Learning/attachments"
+    "ME 599"
   ]
 }
